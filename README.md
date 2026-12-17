@@ -118,7 +118,7 @@ pytest -q
 
 ## Tests
 
-110 tests, on Python 3.10, 3.11, 3.12 and 3.13 in CI, including a test that
+76 tests, on Python 3.10, 3.11, 3.12 and 3.13 in CI, including a test that
 asserts tasks genuinely overlap on a thread pool rather than merely finishing
 in the right order.
 
